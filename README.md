@@ -146,13 +146,13 @@ Flags `onKeyDown`, `onKeyUp`, and `onKeyPress`.
 
 ## The Real Point
 
-Every rule in this plugin is something I have seen suggested in an actual code review, standup, or Slack thread. Not as a joke. As a genuine engineering opinion delivered with confidence.
+Every rule in this plugin is something I have seen suggested in an actual code review, standup, or a chat group. Not as a joke. As a genuine engineering opinion delivered with confidence.
 
 This plugin exists because the gap between "what engineers say casually" and "what ships to production" is smaller than anyone admits. The error messages are satire. The practices they describe are real. The codebases that follow them are in production right now, serving millions of users who cannot navigate them with a keyboard.
 
 If any of these rules made you think "wait, we actually do that" -- that is the point.
 
-I build [eslint-plugin-a11y-enforce](https://github.com/vmvenkatesh78/eslint-plugin-a11y-enforce), an ESLint plugin that catches accessibility composition errors. `bad-vibes` is its evil twin. One enforces the worst practices with corporate confidence. The other enforces the correct ones with ARIA spec references. Both use the same AST visitor infrastructure. Only one should be in your CI pipeline.
+I am building [eslint-plugin-a11y-enforce](https://github.com/vmvenkatesh78/eslint-plugin-a11y-enforce), an ESLint plugin that catches accessibility composition errors. `bad-vibes` is its evil twin. One enforces the worst practices with corporate confidence. The other enforces the correct ones with ARIA spec references. Both use the same AST visitor infrastructure. Only one should be in your CI pipeline.
 
 ## Technical Details
 
